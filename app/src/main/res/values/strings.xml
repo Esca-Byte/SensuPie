@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sensu</string>
+    <string name="tile_label">Sensu Pie</string>
+    <string name="accessibility_service_summary">Opens the radial pie menu from the screen edge and executes your chosen slices.</string>
+    <string name="accessibility_service_description">Swipe inward from an edge handle to open your radial pie menu and run actions like Back, Home, Recents, Notifications, Quick Settings, Lock Screen, Screenshot, Scrolling, and custom app/system controls with one thumb. Non-pie taps pass through to the underlying app, and nothing leaves your device.</string>
+    <string name="shortcut_toggle_pause_short">Pause / Resume</string>
+    <string name="shortcut_toggle_pause_long">Pause or resume Sensu</string>
+    <string name="shortcut_practice_short">Practice</string>
+    <string name="shortcut_practice_long">Open Practice Arena</string>
+    <string name="shortcut_backup_short">Settings</string>
+    <string name="shortcut_backup_long">Settings &amp; Backup</string>
+</resources>

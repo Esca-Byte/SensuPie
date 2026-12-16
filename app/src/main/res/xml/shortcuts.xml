@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="toggle_pause"
+        android:enabled="true"
+        android:icon="@drawable/ic_pie_tile"
+        android:shortcutShortLabel="@string/shortcut_toggle_pause_short"
+        android:shortcutLongLabel="@string/shortcut_toggle_pause_long">
+        <intent
+            android:action="com.sensupie.app.action.TOGGLE_PAUSE"
+            android:targetPackage="com.sensupie.app"
+            android:targetClass="com.sensupie.app.MainActivity" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="open_practice"
+        android:enabled="true"
+        android:icon="@drawable/ic_pie_tile"
+        android:shortcutShortLabel="@string/shortcut_practice_short"
+        android:shortcutLongLabel="@string/shortcut_practice_long">
+        <intent
+            android:action="com.sensupie.app.action.OPEN_PRACTICE"
+            android:targetPackage="com.sensupie.app"
+            android:targetClass="com.sensupie.app.MainActivity" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="open_backup"
+        android:enabled="true"
+        android:icon="@drawable/ic_pie_tile"
+        android:shortcutShortLabel="@string/shortcut_backup_short"
+        android:shortcutLongLabel="@string/shortcut_backup_long">
+        <intent
+            android:action="com.sensupie.app.action.OPEN_SETTINGS"
+            android:targetPackage="com.sensupie.app"
+            android:targetClass="com.sensupie.app.MainActivity" />
+    </shortcut>
+</shortcuts>

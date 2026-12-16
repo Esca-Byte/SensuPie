@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest a new action, theme, or improvement for SensuPie
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Feature idea
+      description: Describe what you'd like to see in SensuPie and why it would be useful.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Additional context
+      description: Any mockups, edge cases, or examples.
+    validations:
+      required: false

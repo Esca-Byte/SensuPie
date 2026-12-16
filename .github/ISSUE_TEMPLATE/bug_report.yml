@@ -1,0 +1,35 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in SensuPie
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Swipe from the right edge...
+        2. Select slice...
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device & Android version
+      placeholder: "e.g., Pixel 8, Android 15"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: SensuPie version
+      placeholder: "e.g., 0.2.0"
+    validations:
+      required: true
