@@ -2,6 +2,12 @@
 
 All notable changes to **SensuPie** are documented in this file.
 
+## [0.2.1] - 2026-12-16
+
+### Changed
+- Signed release APKs with a permanent release keystore for seamless in-place updates and Obtainium auto-updates.
+- Added app logo and streamlined `README.md`.
+
 ## [0.2.0] - 2026-12-16
 
 ### Added
